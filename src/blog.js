@@ -1,17 +1,17 @@
 const blog = {
-  title: "My Blog",
-  author: "Student Name",
-  about: "This is my personal blog about learning React.",
+  title: "My Personal Blog",
+  author: "Hashka-cyber",
+  about: "This blog is about learning React step by step.",
   articles: [
     {
       id: 1,
-      title: "First Post",
-      content: "React is component-based."
+      title: "React Basics",
+      content: "React uses components to build UI."
     },
     {
       id: 2,
-      title: "Second Post",
-      content: "Props help pass data."
+      title: "Need Help?",
+      content: "Call 0708853067 for more information."
     }
   ]
 };
